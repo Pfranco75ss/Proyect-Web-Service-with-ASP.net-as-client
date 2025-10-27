@@ -1,0 +1,23 @@
+# Archivos específicos del usuario
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Resultados de la compilación
+[Dd]ebug/
+[Rr]elease/
+[Aa]rm64/
+[Bb]in/
+[Oo]bj/
+
+# Archivos de cache de Visual Studio
+.vs/
+.cache/
+
+# Paquetes y dependencias (si se usan)
+packages/
+
+# Archivos de configuración sensibles
+web.config
